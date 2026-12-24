@@ -1,5 +1,5 @@
 # exact-match-engine-
 
-## Repository status
+This repository is a reserved placeholder. No separately verified product or hosted application is associated with it.
 
-This repository currently has only a minimal name-only README and no verified product or production-runtime description. Do not treat it as the authoritative Exact Match Engine implementation or a deployed service. The separately named [jussray/exact-match-engine](https://github.com/jussray/exact-match-engine) contains the fuller deterministic reconciliation product source; confirm the intended canonical repository before building on this stub.
+For the fuller reconciliation project, see [Exact Match Engine](https://github.com/jussray/exact-match-engine). Confirm canonical ownership before developing or repurposing this repository. Public visibility does not establish a license grant.
